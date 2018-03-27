@@ -95,3 +95,18 @@ In this section, we'll tie together the concepts of React _and_ Redux using the 
 Lab 6 - React + Redux
 
 ---
+
+## Prerequisites
+
+- Working understanding of JavaScript is essential
+- Familiarity with ES2015, but not necessarily full understanding
+- Some experience with build tooling is a plus, as is familiarity with the Node/NPM ecosystem
+- Some experience with other frameworks (e.g. AngularJS, Angular, Vue, or even React)
+
+## Technical requirements
+
+- NodeJS LTS (8.9.0 at the time of this writing)
+- NPM 5
+- Yarn is a _nice to have_ would we'd recommend it
+
+We'll send out an e-mail a week or so before the workshop with various links, including the repository for the workshops where a setup script can be run to validate environment setup. The less time we spend debugging specific environment issues, the more time we'll have for actual content 😄 
