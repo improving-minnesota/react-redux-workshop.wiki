@@ -20,9 +20,9 @@ Lab 1 - Project setup
 We will begin by illustrating some foundational goals of React and the problems that React is trying to solve. We'll segway into components (functional and class-based), including concepts such as lifecycle methods, expression bindings, and props.
 
 - What is JSX?
+- Functional components
 - A pure component
   - lifecycle methods
-- Functional components
 - Expression bindings
 - Props
   - Sending props downward
