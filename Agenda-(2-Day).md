@@ -23,9 +23,9 @@ We will begin by illustrating some foundational goals of React and the problems 
 - Functional components
 - Expression bindings
 - Props
-  - Simple pass through props
+  - Sending props downward
   - children
-  -  
+  - Sending props upward
 
 ---
 
