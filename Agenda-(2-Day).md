@@ -1,6 +1,6 @@
 ## Project setup and build tooling
 
-A preliminary discussion for some general build tools and terminology. From this foundatiol basis, it will become apparent how these disparate pieces of build tooling coalesce to form a modern React application.
+A preliminary discussion for some general build tools and terminology. From this foundational basis, it will become apparent how these disparate pieces of build tooling coalesce to form a modern React application.
 
 - NodeJS
 - NPM
