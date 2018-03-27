@@ -65,3 +65,32 @@ Lab 4 - Simple routing
 ---
 
 ## Introduction to Redux
+
+Redux is the definitive state-management solution for React. In this section, we'll explore some concepts of Redux like actions, action creators, reducers, and the store, while _briefly_ describing its relation to a React application
+
+- The central tenets of Redux
+- Central, global store
+- Actions
+- Action creators
+- Reducers
+
+---
+
+Lab 5 - Redux
+
+---
+
+## React + Redux
+
+In this section, we'll tie together the concepts of React _and_ Redux using the library react-redux, as well as some more advanced topics like async action creators (for data fetching and other async actions), as well as when it makes sense to integrate Redux into your application.
+
+- When to integrate Redux
+- Setting up React + Redux
+- Async action creators
+- Middleware
+
+---
+
+Lab 6 - React + Redux
+
+---
