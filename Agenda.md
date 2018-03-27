@@ -1,6 +1,4 @@
-# Agenda
-
-### Project setup and build tooling
+## Project setup and build tooling
 
 Discussion of the build tooling around the React ecosystem.
 
@@ -10,9 +8,9 @@ Discussion of the build tooling around the React ecosystem.
 - webpack (module bundler)
 - jest (unit test runner)
 
-#### Lab 01: Project setup
+### Lab 01: Project setup
 
-### React basics
+## React basics
 
 - High level introduction to React concepts: what React is and why it matters.
 - Virtual DOM
@@ -24,17 +22,17 @@ Discussion of the build tooling around the React ecosystem.
 - The component lifecycle and component lifecycle methods
 - Testing and test basics with Enzyme & Jest
 
-#### Lab 02: Your first React component
+### Lab 02: Your first React component
 
-### Routing
+## Routing
 
 - react-router and core concepts
 - Single page app and client-side routing
 - `BrowserRouter`, `Route`, and other react-router components
 
-#### Lab 03: Routing
+### Lab 03: Routing
 
-### Redux
+## Redux
 
 - Foundational principles of Redux
 - Benefits of Redux
@@ -46,12 +44,12 @@ Discussion of the build tooling around the React ecosystem.
   - Async action creators
 - Components, containers, and connected components
 
-#### Lab 04: Implementing Redux
+### Lab 04: Implementing Redux
 
-### Forms and validation
+## Forms and validation
 
 - Controlled components
 - React bootstrap
 - Validation with components
 
-#### Lab 05: Validation
+### Lab 05: Validation
