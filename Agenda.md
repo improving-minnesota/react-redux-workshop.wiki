@@ -1,6 +1,6 @@
 ## Project setup and build tooling
 
-Discussion of the build tooling around the React ecosystem.
+A primer discussion on the required build tooling and cursory information around the React ecosystem. This will be helpful as _these_ are the tools we'll be using in the labs and when using React.
 
 - NPM
 - NodeJS
