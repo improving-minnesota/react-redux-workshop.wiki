@@ -53,3 +53,11 @@ Discussion of the build tooling around the React ecosystem.
 - Validation with components
 
 ### Lab 05: Validation
+
+---
+
+## Project requirements
+
+- NodeJS >= LTS (8.9.0)
+- NPM >= 5
+- Yarn >= 1.0.0 is a nice to have
