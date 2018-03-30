@@ -96,6 +96,10 @@ Lab 6 - React + Redux
 
 ---
 
+## Special topics
+
+In this section, we'll have a few hours to tailor the discussion towards client requests, e.g. form handling (Redux Form, Formik, final-form), styling (CSS in JS,  CSS Modules, etc.), or whatever areas of particular need/concern are noted. We're here to help, and want to deliver the most meaningful and valuable content we can!
+
 ## Prerequisites
 
 - Working understanding of JavaScript is essential
